@@ -1,0 +1,9 @@
+*.exe
+*.o
+*.res
+*.rc
+preview*.png
+preview*.bmp
+whitelist.txt
+.DS_Store
+Thumbs.db
