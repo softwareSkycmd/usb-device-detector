@@ -80,10 +80,10 @@ UsbDetector/
 
 ## 许可
 
-本项目采用「个人非商业免费 / 商业授权收费」双授权协议，详见 [LICENSE](LICENSE)。
+本项目采用 [PolyForm Noncommercial License 1.0.0](LICENSE)（`PolyForm-NC-1.0.0`）。
 
-- 个人、家庭、学习、研究等非商业用途：免费使用和修改；分发时须完整保留协议与版权声明。
-- 公司、组织、机关、学校等机构使用，以及任何营利性使用：须事先取得商业授权。
-- 商业授权费用另行协商。联系方式：GitHub 私信 [softwareSkycmd](https://github.com/softwareSkycmd)，或在本仓库提 Issue 说明使用场景与规模。
+- **个人非商业用途免费**：研究、学习、实验、测试、爱好、私人娱乐等，可自由使用、修改和分发；分发时须附带协议文本与版权声明。
+- **非营利组织免费**：慈善机构、学校、公共研究机构、公共安全/卫生组织、环保组织、政府机关，不论资金来源。
+- **商业用途需另行授权**：营利性使用、将本软件集成进付费产品或对外提供服务等。通过 GitHub 私信 [softwareSkycmd](https://github.com/softwareSkycmd)，或在本仓库提 Issue 说明使用场景与规模。
 
-未经书面授权的商业使用构成侵权。
+这是源码可见（source-available）协议，不是开源协议。
