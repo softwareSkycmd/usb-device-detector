@@ -1,3 +1,5 @@
+rem Copyright (c) 2026 softwareSkycmd
+rem 个人非商业用途免费；商业使用须另行授权，详见 LICENSE。
 @echo off
 setlocal EnableDelayedExpansion
 title 编译 U 盘设备识别助手
