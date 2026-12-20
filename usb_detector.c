@@ -1,4 +1,8 @@
 /*
+ * Copyright (c) 2026 softwareSkycmd
+ * 个人非商业用途免费；商业使用须另行授权，详见 LICENSE。
+ */
+/*
  * U 盘设备识别助手 —— 纯 C / Win32 原生实现
  *
  * 功能（Demo 级，不含格式化）：
